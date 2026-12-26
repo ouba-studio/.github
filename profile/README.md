@@ -2,7 +2,7 @@
 
 **Reader-first AI interactive fiction & romance** — authored branching premises you read at book width and steer with suggested choices or your own typed lines, with deterministic story-level memory across 20+ turns.
 
-- **Web:** [ouba.art](https://www.ouba.art/)
+- **Web:** [ouba.art](https://www.ouba.art/) · **Ouba Labs (Free Local Tools):** [ouba.art/labs](https://www.ouba.art/labs)
 - **iPhone (App Store):** [Ouba: Interactive Romance](https://apps.apple.com/app/id6832320645)
 - **Android (Google Play):** [Ouba — AI Interactive Fiction](https://play.google.com/store/apps/details?id=com.ouba.app)
 - **Student Perk:** [Ouba+ for Students ($0 USD, verified `.edu` / university)](https://www.ouba.art/students)
@@ -13,6 +13,7 @@
 
 ## Interactive Tools, Spaces & Notebooks
 
+- **[Ouba Labs — Free Local Audiobook Studio, Chat Rescue & Author Tools](https://www.ouba.art/labs)** — Zero-upload browser tools: [Multi-Voice Audiobook Studio (Kokoro-82M WebGPU)](https://www.ouba.art/tools/story-to-audiobook), [AI Chat & Bot Importer](https://www.ouba.art/tools/ai-chat-importer), [Offline Chat Export Viewer](https://www.ouba.art/tools/chat-export-viewer), [For Indie Authors (Chapter 1 Trailers)](https://www.ouba.art/for-authors), and [AO3 Audiobook Guide](https://www.ouba.art/ao3-audiobook-maker).
 - **[2026 10-App Interactive Fiction Benchmark Explorer](https://www.ouba.art/tools/benchmark-explorer)** — Interactive filterable/sortable explorer with CSV/JSON downloads and APA/BibTeX citations.
 - **[Hugging Face Interactive Benchmark Space](https://huggingface.co/spaces/oubaapp/ai-story-benchmark-explorer)** — Live static app comparing 10 consumer AI story platforms on time-to-first-story, free-tier walls, and 15-turn verbatim recall.
 - **[Reproducible Google Colab Notebooks](https://colab.research.google.com/github/ouba-studio/ai-story-apps-benchmark-2026/blob/main/notebooks/state_drift_analysis_notebook.ipynb)** — State Drift EDA (`ai-story-apps-benchmark-2026`), plus [C.AI ZIP Recovery & Dead-App Rescue](https://colab.research.google.com/github/ouba-studio/cai-export-zip-unlocker/blob/main/cai-export-zip-unlocker.ipynb), [Shutdown Tracker (`killedbyai.net` join)](https://colab.research.google.com/github/ouba-studio/ai-companion-migration-guide/blob/main/shutdown-tracker.ipynb), [Tavern PNG/V3 Card Linter](https://colab.research.google.com/github/ouba-studio/ouba-card-lint/blob/main/card-lint.ipynb), and [Lorebook Recursion Tracer](https://colab.research.google.com/github/ouba-studio/ouba-lorebook-trace/blob/main/lorebook-trace.ipynb).
@@ -46,6 +47,7 @@
 
 ## Browser Extensions, Demos, Publications & Official Profiles
 
+- **Open-Source Browser Extensions & Userscript (MIT):** [Ouba Extensions Suite (`ouba-studio/ouba-extensions`)](https://github.com/ouba-studio/ouba-extensions) — AO3 full-cast audiobook userscript, Chat Rescue v2.0.0, and Side-Panel Audiobook Reader v1.0.0 ([v2.0.0 Release Downloads](https://github.com/ouba-studio/ouba-extensions/releases/tag/v2.0.0))
 - **Chrome Web Store & Microsoft Edge Add-ons:** [Chrome — Ouba Chat Export Viewer](https://chromewebstore.google.com/detail/ouba-chat-export-viewer/hfdhflpakmpaofadnfakbkgkebhojfje) · [Edge — Ouba Chat Export Viewer](https://microsoftedge.microsoft.com/addons/detail/nehieicfacpajeebahaonhoapadijoho) · [Edge — Ouba Story Launcher](https://microsoftedge.microsoft.com/addons/detail/hoofpkfilljmkhohhoaebbclapakbagh)
 - **Firefox Add-ons (AMO):** [Ouba Story Launcher](https://addons.mozilla.org/en-US/firefox/addon/ouba-story-launcher/) · [Romance TBR & Trope Tracker](https://addons.mozilla.org/en-US/firefox/addon/romance-tbr-trope-tracker/) · [IF Route Notes](https://addons.mozilla.org/en-US/firefox/addon/if-route-notes/)
 - **Playable Demo — *The Midnight Bookshop*:** [itch.io](https://ouba-art.itch.io/the-midnight-bookshop) · [Vercel HTML5](https://ouba-midnight-bookshop.vercel.app/) · [IndieDB](https://www.indiedb.com/games/the-midnight-bookshop) · [IFWiki](https://www.ifwiki.org/The_Midnight_Bookshop) · [IFDB](https://ifdb.org/viewgame?id=ku32o1jvi5fnb95q)
